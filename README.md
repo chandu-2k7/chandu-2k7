@@ -1,6 +1,6 @@
 ## 👋 About Me
 
-- 👨‍💻 **Name:** Vidya Sagar
+- 👨‍💻 **Name:** E.Vidya Sagar
 - 🔗 **GitHub:** @chandu-2k7
 - 🎯 **Interests:** Python Full-Stack, DSA, SQL/DBMS
 - 🚀 **Goal:** Building scalable and real-world applications
